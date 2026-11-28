@@ -1,5 +1,10 @@
-# airetsa's homelab
+## Overview
+Current (and past) repository holding the base for my homelab.
 
-All of my homelabbing code, new and old :3
-
-Old iterations of the homelab are stored in branches.
+Brief overview of important points of my setup:
+- Proxmox node (9.2.x)
+    - HPE ML350 Gen10
+    - 1x 10c/20t Xeon Scalable
+    - 4x 32GB DDR4 RAM
+    - Mixed 2.5 SAS HDDs and SSDs
+    - 1x NVIDIA A2000 12GB
